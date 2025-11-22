@@ -1,0 +1,35 @@
+.titlecontainer{
+	justify-content:center;
+	text-align:center;
+	margin-bottom:50px;
+	
+}
+.title{
+	font-family: "Georgia", "Times New Roman", serif; 
+	color: #3f2e1e;
+	letter-spacing: 1px;
+	position: relative;
+	border: 1px solid black;
+	display:inline-block;
+	justify-content:center;
+	background-color:#FFEB99;
+	border-radius: 15px;
+	padding:20px;
+}
+#lyrics{
+	font-family: "Georgia", "Times New Roman", serif; 
+	color: #3f2e1e;
+	letter-spacing: 1px;
+	position: relative;
+	border: 1px solid black;
+	display:flex;
+	margin:0 auto;
+	text-align:center;
+	background-color:#FFEB99;
+	width:fit-content;
+	border-radius: 15px;
+	padding:20px;
+}
+body{
+	background-color:#FFD700;
+}
